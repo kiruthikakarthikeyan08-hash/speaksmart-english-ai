@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+venv/
+__pycache__/
+node_modules/
+.vscode/
+*.db
+*.sqlite
+*.sqlite3
+speaksmart-english-ai/
